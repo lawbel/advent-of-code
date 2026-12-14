@@ -8,6 +8,7 @@ author = { name = "Lawrence Bell", email = "lawbel@hotmail.co.uk" }
 
 [project.scripts]
 day-01 = "aoc_2026:day_01.main"
+day-02 = "aoc_2026:day_02.main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
