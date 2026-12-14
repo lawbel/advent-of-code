@@ -3,10 +3,9 @@
 import collections
 import pathlib
 
-inputs = pathlib.Path("inputs/day_01.txt")
-
 
 def main() -> None:
+    inputs = pathlib.Path("inputs/day_01.txt")
     text = inputs.read_text()
     print(part_1(text))
     print(part_2(text))
