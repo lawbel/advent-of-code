@@ -9,4 +9,7 @@ def test_part_1() -> None:
 
 
 def test_part_2() -> None:
-    pass
+    assert 32 == day_02.part_2("rybryb")
+    assert 33 == day_02.part_2("vrvbvg")
+    assert 55 == day_02.part_2("groovyyoyo")
+    assert 103 == day_02.part_2("roygbvroygbvroygbv")
