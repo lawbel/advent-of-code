@@ -1,0 +1,21 @@
+[project]
+name = "aoc-2026"
+version = "0.1.0"
+description = "My attempt at Advent of Code 2026"
+requires-python = ">=3.13"
+dependencies = []
+author = { name = "Lawrence Bell", email = "lawbel@hotmail.co.uk" }
+
+[project.scripts]
+day-01 = "aoc_2026:day_01.main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=9.2.0"]
