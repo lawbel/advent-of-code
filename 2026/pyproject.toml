@@ -14,6 +14,7 @@ day-03 = "aoc_2026:day_03.main"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+console_output_style = "times"
 
 [build-system]
 requires = ["uv_build>=0.13.14,<0.14.0"]
