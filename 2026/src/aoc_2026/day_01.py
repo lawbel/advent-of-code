@@ -36,5 +36,5 @@ def part_2(text: str) -> int:
     return result
 
 
-def parse(text) -> list[int]:
+def parse(text: str) -> list[int]:
     return [int(n) for n in text.split()]

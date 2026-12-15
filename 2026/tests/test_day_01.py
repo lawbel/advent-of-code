@@ -2,11 +2,11 @@ from aoc_2026 import day_01
 
 
 def test_part_1() -> None:
-    assert 186_276 == day_01.part_1(example)
+    assert day_01.part_1(example) == 186_276
 
 
 def test_part_2() -> None:
-    assert 193_050 == day_01.part_2(example)
+    assert day_01.part_2(example) == 193_050
 
 
 example = """
