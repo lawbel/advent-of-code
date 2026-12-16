@@ -31,15 +31,16 @@ def count_tree_squares(grid: list[list[Tile]]) -> int:
             if tile != Tile.Tree:
                 continue
 
-            max_width = (width - 1) - x
-            max_height = (height - 1) - y
+            max_width = width - x
+            max_height = height - y
             max_size = min(max_width, max_height)
 
-            for size in range(1, max_size + 1):
+            top_left = Coord(x, y)
+            for size in range(1, max_size):
                 corners = [
-                    Coord(x + size, y),
-                    Coord(x, y + size),
-                    Coord(x + size, y + size),
+                    top_left + Coord(size, 0),
+                    top_left + Coord(0, size),
+                    top_left + Coord(size, size),
                 ]
                 if all(grid[pt.y][pt.x] == Tile.Tree for pt in corners):
                     squares += 1
@@ -55,6 +56,9 @@ def part_2(text: str) -> None:
 class Coord:
     x: int
     y: int
+
+    def __add__(self, other: Coord) -> Coord:
+        return Coord(self.x + other.x, self.y + other.y)
 
 
 class Tile(StrEnum):
