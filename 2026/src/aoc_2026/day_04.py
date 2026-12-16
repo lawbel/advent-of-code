@@ -12,6 +12,7 @@ def main() -> None:
     inputs = pathlib.Path("inputs/day_04.txt")
     text = inputs.read_text()
     print(part_1(text))
+    print(part_2(text))
 
 
 def part_1(text: str) -> int:
@@ -40,7 +41,10 @@ def transpose[T](
 
 
 def part_2(text: str) -> int:
-    raise NotImplementedError
+    trimmed = text.strip()
+    joined = "".join(trimmed.splitlines())
+    barcode = parse_line(joined)
+    return minimum_printer_instructions(barcode)
 
 
 class Colour(StrEnum):
