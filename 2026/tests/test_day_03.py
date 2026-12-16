@@ -11,7 +11,12 @@ def test_part_1() -> None:
 
 
 def test_part_2() -> None:
-    pass
+    for grid in one_squares_rotated:
+        assert day_03.part_2(grid) == 1
+    for grid in six_squares_rotated:
+        assert day_03.part_2(grid) == 6
+    assert day_03.part_2(five_squares_rotated) == 5
+    assert day_03.part_2(hundred_ninety_six_squares_rotated) == 196
 
 
 one_square_a = """
@@ -109,4 +114,91 @@ thirty_squares = """
 #####
 #####
 #####
+"""
+
+
+one_square_rotated_a = """
+#...#
+.....
+.....
+.....
+#...#
+"""
+
+one_square_rotated_b = """
+.#...
+....#
+.....
+#....
+...#.
+"""
+
+one_square_rotated_c = """
+..#..
+.....
+#...#
+.....
+..#..
+"""
+
+one_square_rotated_d = """
+....#..
+.......
+#......
+.......
+......#
+.......
+..#....
+"""
+
+one_squares_rotated = [
+    one_square_rotated_a,
+    one_square_rotated_b,
+    one_square_rotated_c,
+    one_square_rotated_d,
+]
+
+
+six_squares_rotated_a = """
+#..#..#
+.......
+.......
+#..#..#
+.......
+.......
+#..#..#
+"""
+
+six_squares_rotated_b = """
+..#....
+....#..
+.#....#
+...#...
+#....#.
+..#....
+....#..
+"""
+
+six_squares_rotated = [
+    six_squares_rotated_a,
+    six_squares_rotated_b,
+]
+
+
+five_squares_rotated = """
+#.###
+.##.#
+##.##
+.#.#.
+.##.#
+"""
+
+hundred_ninety_six_squares_rotated = """
+#######
+#######
+#######
+#######
+#######
+#######
+#######
 """
