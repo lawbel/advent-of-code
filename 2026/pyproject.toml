@@ -11,6 +11,7 @@ day-01 = "aoc_2026:day_01.main"
 day-02 = "aoc_2026:day_02.main"
 day-03 = "aoc_2026:day_03.main"
 day-04 = "aoc_2026:day_04.main"
+day-05 = "aoc_2026:day_05.main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
