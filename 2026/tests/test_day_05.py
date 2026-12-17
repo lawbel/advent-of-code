@@ -38,4 +38,4 @@ def test_part_1() -> None:
 
 
 def test_part_2() -> None:
-    pass
+    assert day_05.part_2("[9] [*9] [/2] [1->9] [oct] [bksp]") == 35_332_647

@@ -12,6 +12,7 @@ def main() -> None:
     inputs = pathlib.Path("inputs/day_05.txt")
     text = inputs.read_text()
     print(part_1(text))
+    print(part_2(text))
 
 
 def part_1(text: str) -> int:
@@ -20,7 +21,8 @@ def part_1(text: str) -> int:
 
 
 def part_2(text: str) -> int:
-    raise NotImplementedError
+    buttons = parse_many(text)
+    return sum_reachable_below_limit(0, buttons, limit=10_000)
 
 
 def sum_reachable_in_upto_n_button_presses(
@@ -36,6 +38,29 @@ def sum_reachable_in_upto_n_button_presses(
             for button in sequence:
                 value = press(value, button)
             reachable.add(value)
+
+    return sum(reachable)
+
+
+def sum_reachable_below_limit(
+    init_value: int,
+    buttons: list[Button],
+    limit: int,
+) -> int:
+    reachable = {init_value}
+    current_candidates = {init_value}
+
+    while current_candidates:
+        next_candidates: set[int] = set()
+
+        for candidate in current_candidates:
+            for button in buttons:
+                new = press(candidate, button)
+                if new < limit and new not in reachable:
+                    reachable.add(new)
+                    next_candidates.add(new)
+
+        current_candidates = next_candidates
 
     return sum(reachable)
 
