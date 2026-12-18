@@ -17,18 +17,18 @@ def main() -> None:
 
 def part_1(text: str) -> int:
     buttons = parse_many(text)
-    return sum_reachable_in_upto_n_button_presses(0, buttons, n=3)
+    return sum_reachable_in_upto_n_button_presses(buttons, n=3)
 
 
 def part_2(text: str) -> int:
     buttons = parse_many(text)
-    return sum_reachable_below_limit(0, buttons, limit=10_000)
+    return sum_reachable_below_limit(buttons, limit=10_000)
 
 
 def sum_reachable_in_upto_n_button_presses(
-    init_value: int,
     buttons: list[Button],
     n: int,
+    init_value: int = 0,
 ) -> int:
     reachable = {init_value}
 
@@ -43,9 +43,9 @@ def sum_reachable_in_upto_n_button_presses(
 
 
 def sum_reachable_below_limit(
-    init_value: int,
     buttons: list[Button],
     limit: int,
+    init_value: int = 0,
 ) -> int:
     reachable = {init_value}
     current_candidates = {init_value}
