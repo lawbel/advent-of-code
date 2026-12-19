@@ -3,7 +3,7 @@ name = "aoc-2026"
 version = "0.1.0"
 description = "My attempt at Advent of Code 2026"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = ["rustworkx>=0.18.1"]
 author = { name = "Lawrence Bell", email = "lawbel@hotmail.co.uk" }
 
 [project.scripts]
@@ -12,6 +12,7 @@ day-02 = "aoc_2026:day_02.main"
 day-03 = "aoc_2026:day_03.main"
 day-04 = "aoc_2026:day_04.main"
 day-05 = "aoc_2026:day_05.main"
+day-06 = "aoc_2026:day_06.main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
