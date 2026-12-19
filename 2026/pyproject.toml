@@ -18,6 +18,7 @@ day-06 = "aoc_2026:day_06.main"
 testpaths = ["tests"]
 pythonpath = ["."]
 console_output_style = "times"
+addopts = "--no-header"
 
 [build-system]
 requires = ["uv_build>=0.13.14,<0.14.0"]
