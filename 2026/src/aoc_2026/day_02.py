@@ -4,6 +4,7 @@ import pathlib
 from collections import Counter
 from collections.abc import Iterable
 
+
 WAYPOINTS = "roygbv"
 INDEX = {char: i for i, char in enumerate(WAYPOINTS)}
 LOOP = len(WAYPOINTS)

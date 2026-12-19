@@ -1,2 +1,6 @@
 line-length = 80
 indent-width = 4
+
+[lint.isort]
+lines-after-imports = 2
+no-sections = true
